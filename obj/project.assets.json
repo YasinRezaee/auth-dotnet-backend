@@ -5557,11 +5557,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Web Developing\\DotNet6-jwt-refresh-tokens\\YtMovieApis\\auth-dotnet-backend\\YtMovieApis.csproj",
+      "projectUniqueName": "D:\\auth program prctice\\DotNet6-jwt-refresh-tokens\\YtMovieApis\\auth-dotnet-backend\\YtMovieApis.csproj",
       "projectName": "YtMovieApis",
-      "projectPath": "D:\\Web Developing\\DotNet6-jwt-refresh-tokens\\YtMovieApis\\auth-dotnet-backend\\YtMovieApis.csproj",
+      "projectPath": "D:\\auth program prctice\\DotNet6-jwt-refresh-tokens\\YtMovieApis\\auth-dotnet-backend\\YtMovieApis.csproj",
       "packagesPath": "C:\\Users\\victus\\.nuget\\packages\\",
-      "outputPath": "D:\\Web Developing\\DotNet6-jwt-refresh-tokens\\YtMovieApis\\auth-dotnet-backend\\obj\\",
+      "outputPath": "D:\\auth program prctice\\DotNet6-jwt-refresh-tokens\\YtMovieApis\\auth-dotnet-backend\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\victus\\AppData\\Roaming\\NuGet\\NuGet.Config"

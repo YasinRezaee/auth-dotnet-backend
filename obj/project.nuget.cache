@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "lOgewitvXu0=",
+  "dgSpecHash": "39CHXMldank=",
   "success": true,
-  "projectFilePath": "D:\\Web Developing\\DotNet6-jwt-refresh-tokens\\YtMovieApis\\auth-dotnet-backend\\YtMovieApis.csproj",
+  "projectFilePath": "D:\\auth program prctice\\DotNet6-jwt-refresh-tokens\\YtMovieApis\\auth-dotnet-backend\\YtMovieApis.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\victus\\.nuget\\packages\\azure.core\\1.25.0\\azure.core.1.25.0.nupkg.sha512",
     "C:\\Users\\victus\\.nuget\\packages\\azure.identity\\1.7.0\\azure.identity.1.7.0.nupkg.sha512",
